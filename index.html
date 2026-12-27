@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Lívia Guzzo Confeitaria · Tristeza, Porto Alegre</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--cho:#2a1710;--cho2:#3b2218;--tur:#1b7a70;--men:#bfe8df;--cre:#fbf3e6;--cor:#e0454b;--tx:#2a1710;--m:clamp(20px,5vw,72px)}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}html{scroll-behavior:smooth}
+body{font:400 17px/1.6 Manrope,system-ui,sans-serif;color:var(--tx);background:var(--cre)}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Young Serif',serif;font-weight:400;line-height:1.08}
+a{color:inherit}
+section{padding:72px var(--m)}
+.in{max-width:1180px;margin:0 auto}
+.eyebrow{font:800 12px/1 Manrope;letter-spacing:.16em;text-transform:uppercase;margin-bottom:18px;display:block}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;background:var(--cor);color:#fff;font-weight:800;text-decoration:none;border-radius:6px}
+.btn.alt{background:transparent;border:2px solid var(--men);color:var(--men)}
+nav{position:sticky;top:0;z-index:20;background:var(--cho);color:var(--cre);display:flex;align-items:center;justify-content:space-between;padding:10px var(--m);min-height:64px;gap:16px}
+nav b{font:400 20px 'Young Serif',serif}
+nav .links{display:none;gap:26px;font-weight:700;font-size:15px}nav .links a{text-decoration:none;opacity:.8}nav .links a[aria-current]{opacity:1;color:var(--men)}
+nav .btn{min-height:44px;padding:0 18px;font-size:15px}
+@media(min-width:900px){nav .links{display:flex}}
+.hero{background:var(--cho);color:var(--cre);padding:0}
+.hero .pic{aspect-ratio:4/4.4;overflow:hidden;background:#d9d9d9}.hero .pic img{width:100%;height:100%;object-fit:cover}
+.hero .tx{padding:44px var(--m) 64px;position:relative}
+.hero h1{font-size:clamp(40px,11vw,76px);margin-bottom:20px}.hero h1 em{font-style:normal;color:var(--men)}
+.hero p{max-width:30em;opacity:.9;margin-bottom:30px}
+.hero .bt{display:flex;flex-wrap:wrap;gap:14px}
+.selo{position:absolute;right:var(--m);top:-54px;width:108px;height:108px;border-radius:50%;background:var(--men);color:var(--cho);display:grid;place-items:center;text-align:center;font:800 11px/1.25 Manrope;letter-spacing:.08em;text-transform:uppercase;border:4px solid var(--cho)}
+.selo b{display:block;font:400 30px 'Young Serif',serif;letter-spacing:0;color:var(--cor)}
+@media(min-width:900px){.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:640px}.hero .pic{order:2;aspect-ratio:auto;height:100%}.hero .tx{display:flex;flex-direction:column;justify-content:center;padding:80px var(--m)}.selo{right:-54px;top:70px}}
+.faixa{background:var(--tur);color:#fff;padding:22px var(--m);text-align:center;font:800 15px/1.5 Manrope;letter-spacing:.06em}
+.faixa span{margin:0 10px}
+.vit h2,.casa h2,.gal h2,.deps h2,.pedir h2,.duv h2,.hr h2,.como h2{font-size:clamp(32px,7vw,54px);margin-bottom:14px}
+.vit .sub,.sub{max-width:34em;margin-bottom:40px;opacity:.8}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.card{background:#fff;border-radius:10px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 2px 0 rgba(42,23,16,.08)}
+.card .pic img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.cb{padding:16px 16px 20px;display:flex;flex-direction:column;gap:8px;flex:1;min-width:0}
+.cb .n{font:800 12px Manrope;letter-spacing:.14em;color:var(--tur)}
+.cb h3{font-size:21px}.cb p{font-size:15px;line-height:1.5;opacity:.85;flex:1}
+.mini{margin-top:8px;display:inline-flex;align-items:center;min-height:44px;font-weight:800;color:var(--cor);text-decoration:none;border-top:1px solid rgba(42,23,16,.15);padding-top:10px}
+@media(min-width:900px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}}
+.frase{background:var(--men);padding:90px var(--m);text-align:center}
+.frase p{font:400 clamp(28px,6.6vw,56px)/1.15 'Young Serif',serif;max-width:17em;margin:0 auto;color:var(--cho)}
+.casa{background:var(--cho);color:var(--cre)}
+.casa .cols{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
+.casa .pic img{width:100%;object-fit:cover;border-radius:10px}
+.casa .pic.a img{aspect-ratio:4/5}.casa .pic.b img{aspect-ratio:16/10}
+.casa .sub{opacity:.85}
+.casa .eyebrow{color:var(--men)}
+@media(min-width:900px){.casa .cols{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:center;gap:56px}}
+.gal .gr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.g img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:8px}
+@media(min-width:900px){.gal .gr{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.g img{aspect-ratio:1/1}}
+.deps{background:#fff}
+blockquote{border-left:5px solid var(--tur);padding:6px 0 6px 22px;margin-bottom:34px;max-width:46em}
+blockquote p{font:400 clamp(19px,4.6vw,24px)/1.45 'Young Serif',serif;margin-bottom:12px}
+blockquote footer{font-weight:800;font-size:14px;letter-spacing:.06em;color:var(--tur)}
+.como{background:var(--cho2);color:var(--cre)}.como .eyebrow{color:var(--men)}
+.pass{display:grid;gap:22px;margin-top:30px;counter-reset:p}
+.pass div{border-top:2px solid var(--men);padding-top:16px}
+.pass b{font:400 24px 'Young Serif',serif;display:block;margin-bottom:6px;color:var(--men)}
+@media(min-width:900px){.pass{grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}}
+.pedir{background:var(--men)}
+form{background:#fff;border-radius:12px;padding:26px;max-width:640px;display:grid;gap:14px}
+legend{font:400 24px 'Young Serif',serif;margin-bottom:12px}fieldset{border:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;min-width:0}fieldset legend{grid-column:1/-1}
+fieldset label{border:2px solid rgba(42,23,16,.2);border-radius:8px;padding:10px 14px;font-weight:700;display:flex;align-items:center;font-size:15px}
+fieldset label:has(input[type=checkbox]:checked){background:var(--cho);color:var(--cre);border-color:var(--cho)}
+fieldset label:has(:focus-visible){outline:3px solid var(--cor);outline-offset:2px}
+form>label{font-weight:700;font-size:15px}
+form input[type=text]{border:2px solid rgba(42,23,16,.2);border-radius:8px;padding:0 14px;font:inherit}
+[data-msg]{font-size:14px;background:var(--cre);padding:14px;border-radius:8px;line-height:1.5}
+.duv details{border-bottom:1px solid rgba(42,23,16,.2);max-width:46em}.duv summary{font-weight:800;padding:10px 0}.duv details p{padding:0 0 18px;opacity:.85}
+.hr{background:var(--cho);color:var(--cre)}.hr .eyebrow{color:var(--men)}
+.hr .cols{display:grid;gap:36px}@media(min-width:900px){.hr .cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.hr ul{list-style:none;padding:0;max-width:26em}.hr li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid rgba(251,243,230,.2)}
+.hr address{font-style:normal;font-size:19px;margin-bottom:22px}
+body>footer{background:var(--cho);color:var(--cre);text-align:center;font-size:14px;padding:28px var(--m) 110px;border-top:1px solid rgba(251,243,230,.15)}
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:30;transform:translateY(170%);transition:transform 260ms cubic-bezier(.23,1,.32,1);box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.fixo.on{transform:none}@media(min-width:900px){.fixo{display:none}}
+</style></head><body>
+<nav><b>Lívia Guzzo</b><div class="links"><a href="#vitrine">Vitrine</a><a href="#casa">A casa</a><a href="#depoimentos">Avaliações</a><a href="#pedido">Pedido</a><a href="#horario">Horário</a></div><a data-btn data-botao-topo class="btn" href="https://wa.me/5551993261144" target="_blank" rel="noopener">Pedir</a></nav>
+<header class="hero"><div class="pic"><img src="img/naked.jpg" alt="Naked cake com frutas e flores e o selo da Lívia Guzzo" fetchpriority="high"></div>
+<div class="tx"><div class="selo" aria-hidden="true"><span>Tristeza<b>4,7</b>no Google</span></div>
+<span class="eyebrow" data-abre="0" style="color:var(--men)">Confeitaria · Porto Alegre</span>
+<h1 data-abre="1">O doce que fecha a <em>sua mesa</em>.</h1>
+<p data-abre="2">Naked cakes, tortas, cupcakes e docinhos da Lívia Guzzo, na Tristeza. Escolha o que vai hoje e mande o pedido pelo WhatsApp.</p>
+<div class="bt" data-cta-topo data-abre="3"><a data-btn class="btn" href="#pedido">Montar meu pedido</a><a data-btn class="btn alt" href="#vitrine">Ver a vitrine</a></div></div></header>
+<div class="faixa"><span>Nota 4,7 no Google</span><span>·</span><span>282 avaliações</span><span>·</span><span>Rua Dr. Barcelos, 439</span></div>
+<section class="vit" id="vitrine"><div class="in"><span class="eyebrow" style="color:var(--tur)">Vitrine</span><h2>Seis jeitos de pedir doce</h2><p class="sub">Toque em “Pedir este” e a mensagem já sai escrita no WhatsApp. Valores e disponibilidade a gente combina na conversa.</p>
+<div class="grid">
+<article class="card" data-entra="foto"><div class="pic"><img src="img/naked.jpg" alt="Naked cake com frutas e flores" loading="lazy" width="1000" height="1000"></div><div class="cb"><span class="n">01</span><h3>Naked cake com frutas e flores</h3><p>Para a mesa do aniversário: massa à mostra, chocolate escorrendo e o selo da casa no topo.</p><a data-btn class="mini" href="https://wa.me/5551993261144?text=Oi%2C%20L%C3%ADvia%20Guzzo%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Naked%20cake.%20Pode%20me%20passar%20valores%20e%20disponibilidade%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/cupcakes.jpg" alt="Cupcakes" loading="lazy" width="1000" height="1000"></div><div class="cb"><span class="n">02</span><h3>Cupcakes</h3><p>Para o cafezinho da tarde ou para completar a mesa da festa.</p><a data-btn class="mini" href="https://wa.me/5551993261144?text=Oi%2C%20L%C3%ADvia%20Guzzo%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Cupcakes.%20Pode%20me%20passar%20valores%20e%20disponibilidade%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/turquesa.jpg" alt="Bolo decorado turquesa" loading="lazy" width="1000" height="1000"></div><div class="cb"><span class="n">03</span><h3>Bolo decorado turquesa</h3><p>Para quando o bolo precisa ser o presente. Flores e folhas desenhadas na cobertura.</p><a data-btn class="mini" href="https://wa.me/5551993261144?text=Oi%2C%20L%C3%ADvia%20Guzzo%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Bolo%20decorado%20turquesa.%20Pode%20me%20passar%20valores%20e%20disponibilidade%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/limao.jpg" alt="Torta de limão" loading="lazy" width="1000" height="1000"></div><div class="cb"><span class="n">04</span><h3>Torta de limão</h3><p>Para quem gosta de merengue dourado e recheio leve.</p><a data-btn class="mini" href="https://wa.me/5551993261144?text=Oi%2C%20L%C3%ADvia%20Guzzo%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Torta%20de%20lim%C3%A3o.%20Pode%20me%20passar%20valores%20e%20disponibilidade%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/docinhos.jpg" alt="Caixinha de docinhos" loading="lazy" width="1000" height="1000"></div><div class="cb"><span class="n">05</span><h3>Caixinha de docinhos</h3><p>Para levar de presente ou adoçar a reunião.</p><a data-btn class="mini" href="https://wa.me/5551993261144?text=Oi%2C%20L%C3%ADvia%20Guzzo%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Caixinha%20de%20docinhos.%20Pode%20me%20passar%20valores%20e%20disponibilidade%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/cheesecake.jpg" alt="Cheesecake de frutas vermelhas" loading="lazy" width="1000" height="1000"></div><div class="cb"><span class="n">06</span><h3>Cheesecake de frutas vermelhas</h3><p>Para a fatia da tarde, com um café do lado.</p><a data-btn class="mini" href="https://wa.me/5551993261144?text=Oi%2C%20L%C3%ADvia%20Guzzo%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Cheesecake%20de%20frutas%20vermelhas.%20Pode%20me%20passar%20valores%20e%20disponibilidade%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+</div></div></section>
+<section class="frase"><p data-palavras>Bolo bonito, recheio farto e acabamento delicado, na medida.</p></section>
+<section class="casa" id="casa"><div class="in"><div class="cols"><div><span class="eyebrow">A casa</span><h2>Um cantinho azul-turquesa na Tristeza</h2><p class="sub">Porta turquesa na Rua Dr. Barcelos, balcão com os doces e uma mesa para o café da tarde. Quem passa leva a caixinha; quem fica pede a fatia com café.</p><a data-btn class="btn" href="#pedido">Pedir para retirar ou combinar</a></div>
+<div class="pic a" data-entra="foto"><div class="pic"><img src="img/loja.jpg" alt="Interior da confeitaria com lustres acesos" loading="lazy"></div></div></div>
+<div style="margin-top:44px;max-width:34em"><h3 style="font-size:28px;margin-bottom:10px">Fácil de achar</h3><p class="sub" style="margin:0">Rua Dr. Barcelos, 439, bairro Tristeza, zona sul de Porto Alegre.</p></div></div></section>
+<section class="gal"><div class="in"><span class="eyebrow" style="color:var(--tur)">De pertinho</span><h2>Os detalhes que dão fome</h2><p class="sub">Cobertura, merengue, camadas e o selo da casa em cada peça.</p><div class="gr"><div class="g g0"><img src="img/naked-topo.jpg" alt="Topo do naked cake com frutas e flores" loading="lazy"></div><div class="g g1"><img src="img/cupcake-um.jpg" alt="Cupcake de merengue com coração" loading="lazy"></div><div class="g g2"><img src="img/limao-topo.jpg" alt="Merengue maçaricado da torta de limão" loading="lazy"></div><div class="g g3"><img src="img/naked-corte.jpg" alt="Camadas do naked cake" loading="lazy"></div><div class="g g4"><img src="img/cafe.jpg" alt="Café com docinho no pires" loading="lazy"></div><div class="g g5"><img src="img/turquesa-selo.jpg" alt="Selo da Lívia Guzzo no bolo turquesa" loading="lazy"></div></div></div></section>
+<section class="deps" id="depoimentos"><div class="in"><span class="eyebrow" style="color:var(--tur)">Avaliações</span><h2>Quem deu 5 estrelas</h2><p class="sub">Trechos de avaliações de clientes no Google.</p><blockquote data-entra="sobe"><p>Adoro os doces e os salgados, e acho o lugar uma graça. Os 'naked cakes' são perfeitos e fazem sucesso nas festas: recheios fartos e saborosos, boa textura, acabamento delicado, tudo na medida!</p><footer>M R. · no Google</footer></blockquote><blockquote data-entra="sobe"><p>Uma delícia de confeitaria. Lugar muito agradável e com um ótimo atendimento.</p><footer>Katia S. · no Google</footer></blockquote><blockquote data-entra="sobe"><p>Hoje fui ao espaço maravilhoso da Liviaguzzo, além das delícias de sua confeitaria, ambiente lindo, atendimento maravilhoso e uma delicadeza no paladar de sua confeitaria artesanal. Hoje experimentei cheesecake de frutas vermelhas, divino, delicado, não tinha excesso de doce, na medida, perfeito, sua delicadeza na base do seu cheesecake foi incrível</p><footer>Leandra K. · no Google</footer></blockquote></div></section>
+<section class="como"><div class="in"><span class="eyebrow">Como pedir</span><h2>Três passos, sem formulário longo</h2><div class="pass"><div><b>1. Escolha</b>Marque o que vai hoje no pedido logo abaixo.</div><div><b>2. Envie</b>A mensagem sai pronta no seu WhatsApp, é só tocar em enviar.</div><div><b>3. Combine</b>A confeitaria responde com valores, disponibilidade e retirada.</div></div></div></section>
+<section class="pedir" id="pedido"><div class="in"><span class="eyebrow" style="color:var(--cho)">Monte o pedido</span><h2>O que vai hoje?</h2><p class="sub">Marque as opções, escreva o que quiser e mande.</p>
+<form data-pedido="5551993261144" data-oi="Oi, Lívia Guzzo! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="Quais os valores e o que tem disponível?"><fieldset><legend>Escolha as peças</legend><label><input type="checkbox" value="naked cake" checked>naked cake</label><label><input type="checkbox" value="cupcakes">cupcakes</label><label><input type="checkbox" value="bolo decorado">bolo decorado</label><label><input type="checkbox" value="torta de limão">torta de limão</label><label><input type="checkbox" value="docinhos">docinhos</label><label><input type="checkbox" value="cheesecake">cheesecake</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite"></p><a data-btn data-envia class="btn" href="https://wa.me/5551993261144" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="duv"><div class="in"><span class="eyebrow" style="color:var(--tur)">Dúvidas</span><h2>Perguntas rápidas</h2><div style="margin-top:24px">
+<details><summary>Como faço o pedido?</summary><p>Monte o pedido aqui no site e envie pelo WhatsApp. A mensagem já sai pronta.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores variam por peça e tamanho. Pergunte no WhatsApp que a confeitaria passa.</p></details>
+<details><summary>Dá para encomendar bolo para uma data?</summary><p>Pergunte no WhatsApp: conte a data e quantas pessoas e a confeitaria responde o que é possível.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp. A resposta depende do endereço e do dia.</p></details>
+<details><summary>Posso ir até aí?</summary><p>Pode. A confeitaria fica na Rua Dr. Barcelos, 439, na Tristeza, em Porto Alegre. Confira os horários abaixo.</p></details>
+<details><summary>Quais os horários?</summary><p>De terça a sexta, das 11h às 18h30. Sábado, das 10h às 15h. Domingo e segunda ficam fechados.</p></details>
+</div></div></section>
+<section class="hr" id="horario"><div class="in"><div class="cols"><div><span class="eyebrow">Onde e quando</span><h2>Venha tomar um café</h2><address>Rua Dr. Barcelos, 439<br>Tristeza, Porto Alegre, RS<br>CEP 91910-250</address><a data-btn class="btn" href="https://wa.me/5551993261144" target="_blank" rel="noopener">Chamar no WhatsApp</a></div><ul><li><span>Segunda</span><b>Fechado</b></li><li><span>Terça a sexta</span><b>11h às 18h30</b></li><li><span>Sábado</span><b>10h às 15h</b></li><li><span>Domingo</span><b>Fechado</b></li></ul></div></div></section>
+<footer>Lívia Guzzo Confeitaria · Rua Dr. Barcelos, 439, Tristeza, Porto Alegre</footer>
+<a data-btn class="btn fixo" id="fx" href="#pedido">Montar meu pedido</a>
+<script>(function(){var f=document.getElementById('fx');function t(){f.classList.toggle('on',scrollY>700)}addEventListener('scroll',t,{passive:true});t()})()</script>
+<script src="kit.js" defer></script>
+</body></html>
